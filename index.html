@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Advanced Skin Clinic & Haute Aesthetics</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#0B0F19',      
+                        goldLiquid: '#E2B659',    
+                        platinum: '#F4F6F9',      
+                        velvetSlate: '#1E2638',   
+                        mutedGrey: '#8A95A5'     
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'] 
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Modern Luxury Fonts & FontAwesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS Link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- EmailJS Integration SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body class="bg-obsidian text-white font-sans overflow-x-hidden antialiased">
+
+    <!-- Ambient Floating Premium Glow Orbs -->
+    <div class="fixed top-0 left-0 w-full h-full pointer-events-none z-0 overflow-hidden">
+        <div class="absolute top-[-10%] right-[-5%] w-[600px] h-[600px] rounded-full bg-goldLiquid opacity-10 filter blur-[150px] animate-pulse-slow"></div>
+        <div class="absolute bottom-[10%] left-[-10%] w-[500px] h-[500px] rounded-full bg-blue-500 opacity-5 filter blur-[130px]"></div>
+    </div>
+
+    <!-- Header / Minimalist Luxury Navigation -->
+    <header class="fixed top-0 w-full z-50 glass-header border-b border-white/5">
+        <nav class="max-w-7xl mx-auto px-8 py-5 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold tracking-[0.2em] uppercase font-serif">Aura<span class="text-goldLiquid">.</span></a>
+            <ul class="hidden md:flex space-x-10 text-xs uppercase tracking-[0.15em] font-medium text-mutedGrey">
+                <li><a href="#home" class="nav-link-modern text-white">01 / Home</a></li>
+                <li><a href="#services" class="nav-link-modern">02 / Treatments</a></li>
+                <li><a href="#clinical-slider" class="nav-link-modern">03 / Transformations</a></li>
+                <li><a href="#booking" class="nav-link-modern">04 / Appointments</a></li>
+            </ul>
+            <div class="flex items-center space-x-4">
+                <a href="#booking" class="hidden sm:inline-block px-6 py-3 bg-gradient-to-r from-goldLiquid to-[#C59B3F] text-obsidian text-xs uppercase tracking-widest font-bold hover:opacity-90 transition-all duration-300">Book Consultation</a>
+                <button id="mobile-menu-btn" class="md:hidden text-xl text-white focus:outline-none"><i class="fa-solid fa-bars-staggered"></i></button>
+            </div>
+        </nav>
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-obsidian border-b border-white/5 px-8 py-6 flex flex-col space-y-4">
+            <a href="#home" class="text-xs uppercase tracking-widest text-white">01 / Home</a>
+            <a href="#services" class="text-xs uppercase tracking-widest text-mutedGrey">02 / Treatments</a>
+            <a href="#clinical-slider" class="text-xs uppercase tracking-widest text-mutedGrey">03 / Transformations</a>
+            <a href="#booking" class="text-xs uppercase tracking-widest text-mutedGrey">04 / Appointments</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center pt-32 px-8 max-w-7xl mx-auto z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center w-full">
+            <div class="lg:col-span-7 space-y-8">
+                <div class="inline-flex items-center space-x-3 bg-white/5 px-4 py-2 border border-white/10">
+                    <span class="w-2 h-2 bg-goldLiquid animate-ping"></span>
+                    <span class="text-[10px] uppercase tracking-[0.2em] font-semibold text-goldLiquid">Advanced Aesthetics & Skincare</span>
+                </div>
+                <h1 class="text-4xl md:text-7xl font-bold font-serif tracking-tight leading-tight text-white">
+                    Clinical Expertise. <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-mutedGrey to-goldLiquid">Pure Luxury.</span>
+                </h1>
+                <p class="text-base text-mutedGrey max-w-xl font-light leading-relaxed">
+                    Aura blends advanced laser physics with expert facial anatomy. Experience tailored skin rejuvenation inside a private, state-of-the-art luxury clinic.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <a href="#services" class="px-8 py-4 bg-white text-obsidian uppercase tracking-widest text-xs font-bold hover:bg-goldLiquid hover:text-obsidian transition-all text-center">Explore Treatments</a>
+                    <a href="#booking" class="px-8 py-4 border border-white/20 text-white uppercase tracking-widest text-xs font-bold hover:border-goldLiquid hover:text-goldLiquid transition-all text-center">Consultation Intake</a>
+                </div>
+            </div>
+            <div class="lg:col-span-5 relative">
+                <div class="absolute -inset-2 border border-goldLiquid/30 pointer-events-none translate-x-3 translate-y-3 z-0"></div>
+                <div class="relative overflow-hidden z-10 hero-image-container">
+                    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=600" alt="Aura Luxury Clinic Interior" class="w-full h-[550px] object-cover grayscale hover:grayscale-0 transition-all duration-700 premium-img-effect">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Treatments Section -->
+    <section id="services" class="bg-[#0E1422] py-28 px-8 border-y border-white/5 relative z-10">
+        <div class="max-w-7xl mx-auto">
+            <div class="max-w-3xl mb-20 space-y-4">
+                <span class="text-xs uppercase tracking-[0.25em] font-semibold text-goldLiquid block">Exclusive Programs</span>
+                <h2 class="text-3xl md:text-5xl font-bold font-serif tracking-tight">Specialized Skin Modules</h2>
+                <p class="text-mutedGrey max-w-xl font-light text-sm">Select a primary program below to view detailed clinical treatments, downtime information, and specialized recovery sessions.</p>
+            </div>
+
+            <!-- Treatments Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                
+                <!-- Card 1 -->
+                <div data-category="acne" class="service-card group cursor-pointer bg-obsidian p-8 border border-white/5 hover:border-goldLiquid/50 transition-all duration-500 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-goldLiquid/5 rounded-full filter blur-xl translate-x-8 -translate-y-8 group-hover:bg-goldLiquid/20 transition-all"></div>
+                    <div class="text-goldLiquid text-xl mb-8 font-light tracking-widest">01 /</div>
+                    <h3 class="text-lg font-bold uppercase tracking-wider font-serif mb-4 text-white group-hover:text-goldLiquid transition-colors">Medical Acne Suite</h3>
+                    <p class="text-mutedGrey text-xs leading-relaxed mb-8 font-light">Targeted hormonal acne correction, extractions, and professional skin barrier balancing.</p>
+                    <span class="text-[10px] uppercase tracking-widest font-bold text-white group-hover:text-goldLiquid flex items-center gap-2 transition-all">
+                        View Sub-Treatments <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </span>
+                </div>
+
+                <!-- Card 2 -->
+                <div data-category="injectables" class="service-card group cursor-pointer bg-obsidian p-8 border border-white/5 hover:border-goldLiquid/50 transition-all duration-500 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-goldLiquid/5 rounded-full filter blur-xl translate-x-8 -translate-y-8 group-hover:bg-goldLiquid/20 transition-all"></div>
+                    <div class="text-goldLiquid text-xl mb-8 font-light tracking-widest">02 /</div>
+                    <h3 class="text-lg font-bold uppercase tracking-wider font-serif mb-4 text-white group-hover:text-goldLiquid transition-colors">Sculpt & Contour</h3>
+                    <p class="text-mutedGrey text-xs leading-relaxed mb-8 font-light">Precision facial mapping, premium Botox, and structural jawline enhancements.</p>
+                    <span class="text-[10px] uppercase tracking-widest font-bold text-white group-hover:text-goldLiquid flex items-center gap-2 transition-all">
+                        View Sub-Treatments <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </span>
+                </div>
+
+                <!-- Card 3 -->
+                <div data-category="laser" class="service-card group cursor-pointer bg-obsidian p-8 border border-white/5 hover:border-goldLiquid/50 transition-all duration-500 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-goldLiquid/5 rounded-full filter blur-xl translate-x-8 -translate-y-8 group-hover:bg-goldLiquid/20 transition-all"></div>
+                    <div class="text-goldLiquid text-xl mb-8 font-light tracking-widest">03 /</div>
+                    <h3 class="text-lg font-bold uppercase tracking-wider font-serif mb-4 text-white group-hover:text-goldLiquid transition-colors">Laser Solutions</h3>
+                    <p class="text-mutedGrey text-xs leading-relaxed mb-8 font-light">Fractional CO2 resurfacing, advanced pigment targeting, and deep collagen renewal.</p>
+                    <span class="text-[10px] uppercase tracking-widest font-bold text-white group-hover:text-goldLiquid flex items-center gap-2 transition-all">
+                        View Sub-Treatments <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </span>
+                </div>
+
+                <!-- Card 4 -->
+                <div data-category="facials" class="service-card group cursor-pointer bg-obsidian p-8 border border-white/5 hover:border-goldLiquid/50 transition-all duration-500 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-goldLiquid/5 rounded-full filter blur-xl translate-x-8 -translate-y-8 group-hover:bg-goldLiquid/20 transition-all"></div>
+                    <div class="text-goldLiquid text-xl mb-8 font-light tracking-widest">04 /</div>
+                    <h3 class="text-lg font-bold uppercase tracking-wider font-serif mb-4 text-white group-hover:text-goldLiquid transition-colors">Bio-Resurfacing</h3>
+                    <p class="text-mutedGrey text-xs leading-relaxed mb-8 font-light">Deep hydra-extractions, peptide skin infusions, and nourishing moisture lock treatments.</p>
+                    <span class="text-[10px] uppercase tracking-widest font-bold text-white group-hover:text-goldLiquid flex items-center gap-2 transition-all">
+                        View Sub-Treatments <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </span>
+                </div>
+
+            </div>
+
+            <!-- Dynamic Sub-Treatments Tray Container -->
+            <div id="treatments-detail-tray" class="hidden mt-8 bg-obsidian border border-goldLiquid/30 overflow-hidden shadow-2xl">
+                <div class="p-8 lg:p-12">
+                    <div class="flex items-center justify-between border-b border-white/10 pb-6 mb-8">
+                        <div>
+                            <span id="tray-category-badge" class="text-[10px] uppercase tracking-[0.25em] font-semibold text-goldLiquid">TREATMENT SPECIFICATIONS</span>
+                            <h3 id="tray-category-title" class="text-2xl font-bold font-serif uppercase tracking-wide mt-1 text-white">AVAILABLE OPTION MODULES</h3>
+                        </div>
+                        <button id="close-tray-btn" class="w-10 h-10 border border-white/10 hover:border-goldLiquid text-white hover:text-goldLiquid flex items-center justify-center transition-all">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </div>
+
+                    <!-- Dynamic Sub-treatment Injector Grid -->
+                    <div id="tray-content-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Loaded dynamically via script.js -->
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Before/After Lab Comparison Section -->
+    <section id="clinical-slider" class="py-28 px-8 max-w-7xl mx-auto z-10 relative">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+            <div class="lg:col-span-5 space-y-6">
+                <span class="text-xs uppercase tracking-[0.25em] font-semibold text-goldLiquid block">Proven Results</span>
+                <h2 class="text-3xl md:text-5xl font-bold font-serif tracking-tight">Clinical Results</h2>
+                <p class="text-mutedGrey font-light text-sm leading-relaxed">
+                    Slide the clinical divider tool to compare results. Our professional skincare protocols secure deep dermal repair, smooth texture, and balanced pores within a standard 30-day window.
+                </p>
+                <div class="space-y-3 pt-4 border-t border-white/5">
+                    <div class="flex items-center space-x-3 text-xs text-white">
+                        <i class="fa-solid fa-square-check text-goldLiquid"></i> <span>Noticeably smoother skin texture</span>
+                    </div>
+                    <div class="flex items-center space-x-3 text-xs text-white">
+                        <i class="fa-solid fa-square-check text-goldLiquid"></i> <span>Reduced blemishes and pigmentation</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="lg:col-span-7">
+                <div id="before-after-container" class="relative overflow-hidden border border-white/10 shadow-2xl h-[480px] w-full select-none cursor-ew-resize">
+                    <!-- Before Layer -->
+                    <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&q=80&w=800" alt="Before Treatment" class="absolute inset-0 w-full h-full object-cover pointer-events-none grayscale">
+                    
+                    <!-- After Layer -->
+                    <div id="after-image-layer" class="absolute inset-0 overflow-hidden w-1/2 border-r-2 border-goldLiquid">
+                        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&q=80&w=800" alt="After Treatment" class="absolute top-0 left-0 w-full h-full object-cover max-w-none pointer-events-none">
+                    </div>
+
+                    <!-- Labels Overlay -->
+                    <div class="absolute left-6 top-6 bg-obsidian/80 border border-white/10 text-white text-[10px] uppercase tracking-widest px-4 py-2 font-semibold">PRE-TREATMENT</div>
+                    <div class="absolute right-6 top-6 bg-goldLiquid text-obsidian text-[10px] uppercase tracking-widest px-4 py-2 font-bold">AFTER 30 DAYS</div>
+
+                    <!-- Handle Customizer Slider -->
+                    <div id="slider-handle" class="absolute top-0 bottom-0 w-0.5 bg-goldLiquid left-1/2">
+                        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-12 h-12 bg-obsidian border border-goldLiquid flex items-center justify-center shadow-2xl">
+                            <i class="fa-solid fa-angles-left-right text-goldLiquid text-xs"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment & Booking Intake Form Section -->
+    <section id="booking" class="bg-[#0E1422] py-28 px-8 border-t border-white/5 relative z-10">
+        <div class="max-w-6xl mx-auto bg-obsidian border border-white/10 overflow-hidden shadow-2xl relative">
+            <div class="grid grid-cols-1 lg:grid-cols-12">
+                
+                <!-- Info Column -->
+                <div class="lg:col-span-5 bg-gradient-to-br from-[#131A2E] to-obsidian p-12 lg:p-16 flex flex-col justify-between border-r border-white/5">
+                    <div class="space-y-6">
+                        <span class="text-xs uppercase tracking-[0.25em] font-semibold text-goldLiquid block">Booking Desk</span>
+                        <h2 class="text-2xl lg:text-4xl font-bold font-serif tracking-tight leading-tight text-white">Schedule Your Consultation</h2>
+                        <p class="text-mutedGrey text-xs font-light leading-relaxed">
+                            Please complete our secure consultation form below. Our medical team reviews all entries promptly to confirm appointments within 2 hours.
+                        </p>
+                    </div>
+
+                    <div class="space-y-6 pt-12 border-t border-white/5">
+                        <div class="flex items-center space-x-4">
+                            <span class="text-goldLiquid text-lg"><i class="fa-solid fa-phone"></i></span>
+                            <div>
+                                <span class="block text-[9px] uppercase tracking-widest text-mutedGrey">Direct Phone Line</span>
+                                <h4 class="text-base font-semibold text-white tracking-wider">+1 (555) AURA-CLINIC</h4>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <span class="text-goldLiquid text-lg"><i class="fa-solid fa-location-dot"></i></span>
+                            <div>
+                                <span class="block text-[9px] uppercase tracking-widest text-mutedGrey">Clinic Address</span>
+                                <h4 class="text-base font-semibold text-white tracking-wider">Suite 80, Dermal Luxury Tower, NY</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Inputs Container -->
+                <div class="lg:col-span-7 p-12 lg:p-16 bg-obsidian">
+                    <form id="secure-appointment-form" class="space-y-6">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div class="flex flex-col gap-2">
+                                <label for="user_name" class="text-[10px] uppercase tracking-widest font-semibold text-mutedGrey">Full Name</label>
+                                <input type="text" id="user_name" name="user_name" required placeholder="Alice Vance" class="w-full bg-[#131A2E] border border-white/10 px-4 py-3.5 text-sm text-white focus:outline-none focus:border-goldLiquid transition-all">
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <label for="user_email" class="text-[10px] uppercase tracking-widest font-semibold text-mutedGrey">Email Address</label>
+                                <input type="email" id="user_email" name="user_email" required placeholder="alice@example.com" class="w-full bg-[#131A2E] border border-white/10 px-4 py-3.5 text-sm text-white focus:outline-none focus:border-goldLiquid transition-all">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div class="flex flex-col gap-2">
+                                <label for="booking_date" class="text-[10px] uppercase tracking-widest font-semibold text-mutedGrey">Preferred Date</label>
+                                <input type="date" id="booking_date" name="booking_date" required class="w-full bg-[#131A2E] border border-white/10 px-4 py-3.5 text-sm text-white focus:outline-none focus:border-goldLiquid transition-all custom-date-picker">
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <label for="skin_concern" class="text-[10px] uppercase tracking-widest font-semibold text-mutedGrey">Treatment Track</label>
+                                <select id="skin_concern" name="skin_concern" required class="w-full bg-[#131A2E] border border-white/10 px-4 py-3.5 text-sm text-white focus:outline-none focus:border-goldLiquid transition-all">
+                                    <option value="" disabled selected class="bg-obsidian text-gray-400">Select Track...</option>
+                                    <option value="Acne Solutions" class="bg-obsidian">Medical Acne System</option>
+                                    <option value="Botox & Injectables" class="bg-obsidian">Sculpt & Lift Injectables</option>
+                                    <option value="Laser Skin resurfacing" class="bg-obsidian">Precision Laser Treatment</option>
+                                    <option value="Hydrafacial & Peels" class="bg-obsidian">Bio-Resurfacing Modules</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Live Interactive Available Time Slots -->
+                        <div id="live-slots-container" class="hidden bg-[#131A2E] p-5 border border-white/10 space-y-3 transition-all">
+                            <span class="text-[10px] uppercase tracking-widest font-bold text-goldLiquid flex items-center gap-2">
+                                <i class="fa-solid fa-clock animate-pulse"></i> AVAILABLE TIME SLOTS FOR THIS DATE:
+                            </span>
+                            <div id="slots-wrapper" class="grid grid-cols-3 gap-2">
+                                <!-- Loaded securely by script.js -->
+                            </div>
+                            <input type="hidden" id="selected-slot-time" name="selected_slot_time">
+                        </div>
+
+                        <div class="flex flex-col gap-2">
+                            <label for="message" class="text-[10px] uppercase tracking-widest font-semibold text-mutedGrey">Skin History / Concerns</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Please mention any ongoing skin concerns or active treatments..." class="w-full bg-[#131A2E] border border-white/10 px-4 py-3.5 text-sm text-white focus:outline-none focus:border-goldLiquid transition-all resize-none"></textarea>
+                        </div>
+
+                        <button type="submit" id="submit-btn" class="w-full bg-gradient-to-r from-goldLiquid to-[#C59B3F] text-obsidian uppercase tracking-[0.15em] text-xs font-bold py-4 flex items-center justify-center gap-3 hover:opacity-90 transition-all duration-300 shadow-xl">
+                            <span id="btn-label">SUBMIT CONSULTATION REQUEST</span>
+                            <span id="btn-spinner" class="hidden"><i class="fa-solid fa-circle-notch fa-spin text-sm"></i></span>
+                        </button>
+
+                        <div id="form-feedback" class="hidden text-center text-xs font-bold p-4 uppercase tracking-wider border transition-all"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Luxury Minimalist Footer -->
+    <footer class="bg-obsidian text-white pt-20 pb-10 px-8 border-t border-white/5">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+            <div class="space-y-4">
+                <a href="#" class="text-2xl font-bold tracking-[0.2em] uppercase font-serif">Aura<span class="text-goldLiquid">.</span></a>
+                <p class="text-mutedGrey text-xs font-light leading-relaxed">Advanced Clinical Solutions providing modern, personalized dermal transformations and professional skin health treatments.</p>
+            </div>
+            <div class="space-y-4">
+                <h4 class="text-xs uppercase tracking-[0.15em] font-semibold text-goldLiquid">Clinic Hours</h4>
+                <ul class="space-y-2 text-xs text-mutedGrey font-light">
+                    <li>MON — FRI: 09:00 AM - 07:00 PM</li>
+                    <li>SATURDAY: 10:00 AM - 04:00 PM</li>
+                    <li>SUNDAY: CLOSED</li>
+                </ul>
+            </div>
+            <div class="space-y-4">
+                <h4 class="text-xs uppercase tracking-[0.15em] font-semibold text-goldLiquid">Quick Links</h4>
+                <ul class="space-y-2 text-xs text-mutedGrey font-light">
+                    <li><a href="#services" class="hover:text-goldLiquid transition-colors">// Acne Treatments</a></li>
+                    <li><a href="#services" class="hover:text-goldLiquid transition-colors">// Anti-Wrinkle Injectables</a></li>
+                    <li><a href="#services" class="hover:text-goldLiquid transition-colors">// Laser Resurfacing</a></li>
+                    <li><a href="#services" class="hover:text-goldLiquid transition-colors">// Advanced Facials</a></li>
+                </ul>
+            </div>
+            <div class="space-y-4">
+                <h4 class="text-xs uppercase tracking-[0.15em] font-semibold text-goldLiquid">Emergency Desk</h4>
+                <p class="text-mutedGrey text-xs font-light">For severe urgent skin queries post-treatment, reach our team:</p>
+                <p class="text-xl font-bold font-serif text-white tracking-widest">1-800-AURA-MD</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto border-t border-white/5 pt-8 flex flex-col sm:flex-row justify-between text-[10px] text-mutedGrey font-light gap-4">
+            <p>&copy; 2026 AURA CLINICAL LABS. ALL RIGHTS RESERVED.</p>
+            <p class="uppercase tracking-[0.15em] text-goldLiquid font-bold">PREMIUM AESTHETICS PRODUCTION PORTAL</p>
+        </div>
+    </footer>
+
+    <!-- Core Script Engine -->
+    <script src="script.js"></script>
+</body>
+</html>
